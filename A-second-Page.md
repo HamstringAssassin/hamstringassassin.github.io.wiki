@@ -1,1 +1,1 @@
-Heres a second Page. And a link to the home
+Heres a second Page. And a link to the [Home](https://github.com/HamstringAssassin/hamstringassassin.github.io/wiki)
